@@ -1,0 +1,114 @@
+1|1–4: Allah’ı anma, övgü ve hesap günü|5: Kulluk ve yardım isteği|6–7: Doğru yol isteği
+2|1–20: Kitap karşısında üç insan tutumu|30–39: Âdem anlatısı|142–150: Kıble yönü|183–187: Oruç|255–257: Allah’ın egemenliği ve hidayet|282–283: Borçların kaydı|285–286: İnanç ve dua
+3|1–9: Kitabın anlaşılması ve doğru yolda kalma duası|33–63: Meryem, Zekeriyyâ ve Îsâ|121–175: Savaş, yenilgi ve dayanışma|190–195: Yaratılış üzerine düşünme
+4|1–14: Akrabalık, yetimler ve miras|29–36: Mal, can ve toplumsal sorumluluk|58–59: Emanet ve adalet|135: Kişinin kendi aleyhine de olsa adil tanıklığı
+5|1–5: Sözleşmeler ve yiyecekler|6: İbadet öncesi temizlik|8: Öfkeye rağmen adalet|27–32: Âdem’in iki oğlu ve cana kıymanın ağırlığı|112–120: Sofra ve Îsâ’ya yöneltilen soru
+6|74–83: İbrâhim’in halkıyla tartışması|95–103: Yaratılıştaki işaretler|151–153: Temel ahlaki buyruklar
+7|11–27: Âdem, eşi ve İblîs|59–102: Halklarına seslenen elçiler|103–156: Mûsâ ve Firavun|199–202: Bağışlayıcı tutum ve öfkeyle baş etme
+8|1–4: Ganimet sorusu ve inananların tutumu|25–29: Ortak sorumluluk ve emanet|60–61: Savunma hazırlığı ve barışa açıklık
+9|1–13: Antlaşmaların durumu ve koruma isteyenler|60: Sadakanın verileceği kesimler|117–119: Tövbe ve doğruluk|128–129: Elçinin ilgisi ve güven
+10|5–10: Zamanın ölçüsü, işaretler ve karşılık|57–58: Öğüt ve rahmet|75–98: Mûsâ, Firavun ve Yûnus’un halkı
+11|25–49: Nûh ve tufan|50–95: Hûd, Sâlih, İbrâhim, Lût ve Şuayb|112–115: Doğruluk ve sabır
+12|4–18: Yûsuf’un düşü ve kuyu|19–42: Mısır, sınanma ve zindan|43–57: Yönetim ve kıtlık hazırlığı|58–101: Kavuşma ve bağışlama
+13|2–4: Tabiattaki işaretler|17: Sel köpüğü ve kalıcı olan|19–29: Sözünü tutma, sabır ve huzur
+14|5–8: Mûsâ’nın hatırlatması ve şükür|24–27: Ağaç benzetmesi|35–41: İbrâhim’in şehir ve ailesi için duası
+15|9: Vahyin korunması|26–44: İnsanın yaratılışı ve İblîs’in itirazı|51–77: İbrâhim’in konukları ve Lût’un halkı
+16|5–18: Hayvanlar ve yeryüzündeki nimetler|65–69: Su, süt, meyve ve arı|90: Adalet ve iyilik|125–128: Güzel çağrı ve ölçülü karşılık
+17|1: Gece yolculuğu|23–39: Anne baba, harcama ve toplumsal sorumluluk|70: İnsanın onurlandırılması|78–82: İbadet ve Kur’an
+18|9–26: Mağara arkadaşları|32–44: İki bahçe|60–82: Mûsâ’nın öğrenme yolculuğu|83–101: Zülkarneyn
+19|2–15: Zekeriyyâ ve Yahyâ|16–36: Meryem ve Îsâ|41–50: İbrâhim’in babasıyla konuşması
+20|9–48: Mûsâ’nın çağrısı ve görevi|49–98: Firavun, kurtuluş ve buzağı|115–123: Âdem ve unutma
+21|51–73: İbrâhim ve putların sorgulanması|83–90: Eyyûb, Yûnus ve Zekeriyyâ’nın duaları|107: Âlemlere rahmet
+22|1–7: Diriliş ve yaratılış benzetmesi|26–37: Hac ve kurban|39–41: Saldırıya uğrayanlara verilen izin
+23|1–11: İnananların nitelikleri|12–22: İnsan ve tabiat|23–50: Elçilerin çağrıları|99–115: Ölüm, hesap ve dönüş
+24|4–26: İsnat, tanıklık ve duyulan haberi yayma|27–33: Eve girme ve özel hayat|35: Nur benzetmesi|58–61: Ev içi izin ve nezaket
+25|1–10: Vahye yönelik itirazlar|53–54: Sular ve insanın yaratılışı|63–77: Rahmân’ın kullarının tutumu
+26|10–68: Mûsâ ve Firavun|69–104: İbrâhim’in konuşması ve duası|105–191: Nûh’tan Şuayb’a elçi anlatıları|224–227: Şairler ve sözün sorumluluğu
+27|7–14: Mûsâ ve ateş|15–44: Süleyman, karınca ve Sebe hükümdarı|59–64: Yaratılış üzerine sorular
+28|3–28: Mûsâ’nın çocukluğu ve Medyen’e gidişi|29–46: Mûsâ’ya görev verilmesi|76–83: Kârûn ve servet
+29|2–7: İnanç ve sınanma|16–35: İbrâhim ve Lût|41: Örümcek evi benzetmesi|45: Namaz ve davranış
+30|2–7: Rumların yenilgisi ve sonrasına ilişkin haber|20–27: İnsan, aile, diller ve tabiat|41–43: İnsan eliyle yayılan bozuluş
+31|12–19: Lokmân’ın çocuğuna öğütleri|25–32: Yaratılış ve yalnız Allah’a yönelme
+32|4–11: Yaratılış, ruh ve ölüm|15–22: Secde, gece ibadeti ve karşılık
+33|6: Elçiyle inananların bağı|9–27: Kuşatma ve toplumun farklı tepkileri|35: Kadın ve erkeklerin ortak ahlaki sorumluluğu|72–73: Emanet
+34|10–14: Dâvûd ve Süleyman’a verilenler|15–21: Sebe halkı ve bahçeler|34–39: Servet, çocuklar ve yakınlık ölçüsü
+35|1–3: Yaratma ve nimet|27–28: Tabiattaki çeşitlilik ve bilgi|32–37: Kitaba mirasçı olanlar ve karşılık
+36|13–32: Kent halkı ve elçiler|33–44: Toprak, gece ve taşıma|77–83: İlk yaratılış ve yeniden diriliş
+37|75–82: Nûh|83–113: İbrâhim ve kurban sahnesi|114–148: Mûsâ, Hârûn, İlyâs, Lût ve Yûnus
+38|17–26: Dâvûd ve davacıların örneği|30–40: Süleyman|41–44: Eyyûb|71–85: Âdem ve İblîs
+39|9–10: Bilme, kulluk ve sabır|53–59: Ümitsiz olmama ve dönüş|68–75: Diriliş ve hüküm
+40|7–9: Arşı taşıyanların duası|23–46: Firavun çevresindeki inanan kişinin konuşması|60: Dua ve kulluk
+41|9–12: Yer ve göklerin yaratılışı|30–36: Kararlılık ve kötülüğü güzel olanla savma|53–54: Ufuklardaki ve insanın içindeki işaretler
+42|13–15: Din, ayrılığa düşmeme ve adalet|36–43: Danışma, savunma ve bağışlama|51: Vahyin bildirilme yolları
+43|22–32: Ataların yolu ve servet ölçüsü|46–56: Mûsâ ve Firavun|57–65: Îsâ hakkında tartışma
+44|2–8: Kutsanmış gece ve uyarı|17–33: Mûsâ, Firavun ve kurtuluş|40–57: Ayrım günü ve sonuçları
+45|3–13: Yaratılış ve insanların yararına verilenler|21–23: Kötülük, iyilik ve arzuyu ilahlaştırma|28–35: Hesap ve kayıtlar
+46|15–18: Anne babaya iyilik ve olgunluk duası|21–28: Âd halkı ve uyarı|29–32: Cinlerin Kur’an’ı dinlemesi
+47|4: Çatışma ve esirlerin durumu|15: Vaat edilen cennetin tasviri|24: Kur’an üzerine düşünme çağrısı
+48|1–10: Açık fetih, güven ve bağlılık|18–21: Ağaç altında verilen söz|27–29: Mukaddes yere giriş ve topluluğun nitelikleri
+49|6: Haberi doğrulama|9–10: Çatışanları adaletle barıştırma|11–13: Alay, zan, gıybet ve insan çeşitliliği
+50|6–11: Gök, yer ve canlanan toprak|16–23: İnsana yakınlık ve kayıt|41–45: Diriliş ve hatırlatma
+51|15–23: İyilik, paylaşma ve işaretler|24–37: İbrâhim’in konukları|56–58: Kulluk ve rızık
+52|1–16: Yeminler ve hesap günü|17–28: Nimetler ve geçmişi anma|29–43: Elçiye yöneltilen suçlamalar ve karşı sorular
+53|1–18: Vahyin iletilişi|19–30: Putlar ve temelsiz varsayımlar|38–42: Kişisel sorumluluk ve çaba
+54|1–8: Saat, ay ve uyarı|9–42: Geçmiş halkların örnekleri|49–55: Ölçü, kayıt ve sonuç
+55|1–13: Öğretme, yaratma ve denge|14–25: İnsan, cin ve denizler|46–78: Bahçeler ve nimetler
+56|1–14: Büyük olay ve üç grup|57–74: Yaratılış, tohum, su ve ateş|83–96: Ölüm anı ve son karşılık
+57|1–6: Egemenlik, bilgi ve yakınlık|10–19: Paylaşmak ve iman|20: Dünya hayatının geçiciliği|25: Kitap, ölçü ve adalet
+58|1–4: Şikâyeti duyulan kadın ve zıhâr|7–10: Gizli konuşmalar|11: Mecliste yer açma ve bilgi
+59|2–10: Sürgün, malların dağılımı ve dayanışma|18–20: Yarına ne gönderildiğine bakmak|21–24: Kur’an benzetmesi ve Allah’ın adları
+60|1–6: Düşmanlık ortamında bağlılık|8–9: Savaşmayanlara iyilik ve adalet|10–12: Göç eden kadınlar ve bağlılık sözü
+61|2–4: Sözle davranışın tutarlılığı|5–9: Mûsâ ve Îsâ’nın çağrısı|10–14: Kazanç benzetmesi ve destek
+62|2–5: Öğretme ve taşınan bilginin sorumluluğu|9–11: Cuma çağrısı ve alışveriş
+63|1–8: İkiyüzlülük ve dış görünüş|9–11: Mal ve çocukların oyalaması, infak
+64|7–10: Diriliş ve karşılık|14–18: Aile, mal, bağışlama ve paylaşma
+65|1–7: Boşanma süreleri, barınma ve geçim|8–12: Geçmiş örnekler ve yaratılış
+66|1–5: Aile içinde gizlilik ve yemin|6–8: Kişisel sorumluluk ve içten tövbe|10–12: Nûh ve Lût’un eşleri, Firavun’un eşi ve Meryem
+67|1–5: Yaşamın sınama oluşu ve göğün düzeni|15–22: Yeryüzü, rızık ve yol benzetmesi|28–30: Güven ve su
+68|1–7: Kalem, ahlak ve suçlamalar|17–33: Bahçe sahiplerinin sınanması|48–50: Balık sahibinin örneği
+69|4–12: Geçmiş halkların sonu|13–37: Hesap ve verilen kayıtlar|38–52: İletilen sözün niteliği
+70|1–18: Azap ve hesap günü|19–35: Acelecilik, ibadet ve ahlaki tutum
+71|1–12: Nûh’un çağrısı ve bağışlanma|13–20: Yaratılış üzerine hatırlatma|21–28: Halkın tepkisi ve dua
+72|1–15: Cinlerin vahyi dinlemesi|18–23: Kulluğun yönü ve elçinin görevi|26–28: Bilginin ulaştırılması ve korunması
+73|1–9: Gece ibadeti ve ölçülü okuma|10–19: Sabır ve hatırlatma|20: Hastalık, yolculuk ve gücün yettiği kadar okuma
+74|1–7: Kalkıp uyarma görevi|11–31: İnkâr ve cehennem uyarısı|38–48: Her kişinin kazandığına karşı sorumluluğu
+75|1–15: Diriliş ve insanın kendine tanıklığı|16–19: Vahyi acele etmeden dinleme|26–40: Ölüm anı ve ilk yaratılış
+76|1–10: Yaratılış ve karşılık beklemeden doyurma|11–22: Bu tutumun karşılığı|23–31: Vahiy, sabır ve dileme
+77|1–19: Ayrım gününün gelişi|20–28: Yaratılış ve yeryüzü|29–50: Karşılıklar ve yinelenen uyarı
+78|1–16: Büyük haber ve tabiat|17–30: Ayrım günü ve azap|31–40: Kurtuluş ve son uyarı
+79|15–26: Mûsâ’nın Firavun’a gönderilişi|27–33: Gök, yer ve rızık|34–46: Hesap ve saatin bilgisi
+80|1–16: Öğüt arayan kişiye gösterilen ilgi|17–32: Yaratılış ve yiyecek|33–42: Hesap günü ve yüzler
+81|1–14: Dünya düzeninin çözülmesi ve hesap|15–29: Vahyi ileten elçi ve öğüt
+82|1–8: Göklerin çözülmesi ve insanın yaratılışı|9–19: Yazıcılar ve karşılık günü
+83|1–6: Ölçü ve tartıda hile|7–28: Kayıtlar ve karşılık|29–36: İnananlarla alay ve tersine dönen durum
+84|1–6: Gök, yer ve insanın karşılaşması|7–15: Hesabın iki sonucu|16–25: Hâlden hâle geçme ve secde
+85|1–11: Hendek sahipleri ve inananlara eziyet|12–22: Allah’ın gücü ve vahyin korunması
+86|1–10: Gece yıldızı, yaratılış ve gizlenenler|11–17: Kesin söz ve inkârcılara tanınan süre
+87|1–8: Yaratılış ve okutulacak vahiy|9–19: Öğüt, arınma ve âhiret
+88|1–16: İki farklı son|17–26: Yaratılışa bakma, hatırlatma ve hesap
+89|6–14: Âd, Semûd ve Firavun|15–20: Mal ve yetimle sınanma|21–30: Hesap ve huzura ermiş can
+90|1–10: İnsanın zorluğu ve iki yol|11–20: Sarp geçit, doyurmak ve merhamet
+91|1–10: Canı arındırmak ve kötülüğe gömmek|11–15: Semûd’un uyarıyı reddetmesi
+92|1–11: Farklı çabalar ve iki tutum|12–21: Uyarı ve karşılık beklemeden verme
+93|1–5: Terk edilmediğine dair güvence|6–11: Geçmiş nimetler, yetim ve isteyene davranış
+94|1–4: Yükün hafiflemesi|5–8: Zorlukla birlikte kolaylık ve yeniden çaba
+95|1–4: Yeminler ve insanın yaratılışı|5–8: İnsan tutumu, karşılık ve hüküm
+96|1–5: Okuma ve öğrenme|6–8: Kendini ihtiyaçsız görme|9–19: İbadeti engelleme ve secde
+97|1–3: İndiriliş ve gecenin değeri|4–5: Melekler ve esenlik
+98|1–5: Açık delil ve içten kulluk|6–8: Karşılıklar ve hoşnutluk
+99|1–5: Yerin sarsılıp haber vermesi|6–8: En küçük davranışın gösterilmesi
+100|1–5: Koşuş ve toz sahnesi|6–11: Nankörlük, mal sevgisi ve açığa çıkanlar
+101|1–5: Sarsıcı olay ve tasvirler|6–11: Tartı ve karşılık
+102|1–5: Çoğaltma yarışının oyalaması|6–8: Görme ve nimetlerin hesabı
+103|1–2: Zaman ve kayıp|3: İnanç, iyi işler, gerçek ve sabır
+104|1–3: Çekiştirme ve biriktirme|4–9: Ateşin tasviri
+105|1–2: Fil sahiplerinin düzeni|3–5: Düzenin boşa çıkışı
+106|1–2: Kureyş’in alıştığı yolculuklar|3–4: Kulluk, yiyecek ve güven
+107|1–3: Yetim ve yoksula davranış|4–7: İbadette gösteriş ve yardımı esirgeme
+108|1: Verilen bolluk|2–3: Kulluk ve kin besleyenin sonu
+109|1–5: Kullukta açık ayrım|6: İnanç yollarının ayrılması
+110|1–2: Yardım, fetih ve insanların gelişi|3: Övgü ve bağışlanma dileği
+111|1–3: Ebû Leheb ve malın yarar sağlamayışı|4–5: Eşiyle ilgili tasvir
+112|1–2: Birlik ve Samed oluşu|3–4: Soy ve denkliğin reddi
+113|1–2: Sabahın Rabbine sığınma|3–5: Karanlık, düğümlere üfleme ve kıskançlık
+114|1–3: İnsanların Rabbi, hükümdarı ve ilahı|4–6: Sinsi vesvese ve kaynakları

@@ -1,0 +1,31 @@
+<!doctype html><html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14382f"><title>Tefsir Okuyucu · Kur’an Okuma Alanı</title>
+<link rel="stylesheet" href="style.css"><script defer src="tefsir-data.js"></script><script type="module" src="tefsir-reader.mjs"></script>
+</head>
+<body>
+<header class="top library-top"><a class="brand" href="./">Kur’an Okuma Alanı</a></header>
+<main class="tafsir-reader">
+<nav class="mode-nav" aria-label="Uygulama bölümleri"><a href="./">Ana sayfa</a><a id="jump-meal" href="oku.html">Oku</a><a href="tefsir.html" aria-current="page">Tefsir</a></nav>
+<section class="tafsir-head">
+<div class="meta">ELMALILI MUHAMMED HAMDİ YAZIR</div>
+<h1 id="tafsir-title">Tefsir</h1>
+<p><cite>Hak Dini Kur’an Dili</cite> · Sadeleştirilmemiş nüsha</p>
+<div class="surah-tools">
+<label for="t-select">Sure</label><select id="t-select"></select><a href="tefsir.html">Tüm sureler</a>
+</div>
+</section>
+<section aria-label="Tefsir okuma alanı" class="pdf-section">
+<div class="pdf-tools" aria-label="Tefsir sayfa ve boyut ayarları">
+<button id="page-prev" type="button" disabled>Önceki</button>
+<form id="page-form"><label for="page-index" class="sr">Tefsir sayfa numarası</label><input id="page-index" type="number" inputmode="numeric" min="1" value="1" disabled><span id="page-total" aria-hidden="true">/ …</span></form>
+<button id="page-next" type="button" disabled>Sonraki</button>
+<button id="zoom-out" type="button" aria-label="Uzaklaştır" disabled>−</button><button id="zoom-fit" type="button" disabled>Sığdır</button><button id="zoom-in" type="button" aria-label="Yakınlaştır" disabled>+</button>
+</div>
+<p id="pdf-status" class="pdf-status" role="status">Tefsir sayfası yükleniyor…</p>
+<div id="pdf-viewport" class="pdf-viewport"><canvas id="pdf-page" aria-label="Tefsir sayfası" role="img"></canvas></div>
+</section>
+<p class="library-footer"><a id="source-pdf" href="tefsir.html">PDF dosyasını aç</a> · <a id="source-edition" href="https://www.mushafoku.com/tefsir/" target="_blank" rel="noopener noreferrer">Kaynak nüsha ↗</a>. Gösterilen numaralar tefsir dosyasına aittir, Mushaf sayfa numarası değildir.</p>
+</main>
+</body></html>
