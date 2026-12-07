@@ -119,7 +119,7 @@ el("previous").onclick=()=>turn(-1);el("next").onclick=()=>turn(1);el("bookmark"
 el("directory").onclick=()=>openPanel("Sureler ve sayfa aralıkları",()=>{
   const label=mk("label","Sure adı, ayet veya sayfa numarası");
   label.htmlFor="filter";
-  const input=mk("input");input.id="filter";input.type="search";input.placeholder="Örnek: Bakara 255 veya Nâs";
+  const input=mk("input");input.id="filter";input.type="search";input.placeholder="Örnek: 42, Bakara 255 veya Nâs";input.setAttribute("enterkeyhint","go");
   const list=mk("div");body.append(label,input,list);
   function add(title,sub,action,active){
     const b=mk("button","","pagepick");
@@ -131,10 +131,11 @@ el("directory").onclick=()=>openPanel("Sureler ve sayfa aralıkları",()=>{
     list.replaceChildren();
     const raw=normalize(input.value);
     const pair=raw.match(/^(.+?)[\s:/.]+(\d+)\.?\s*(?:ayet)?$/);
-    const pageOnly=/^\d+$/.test(raw);
-    if(pageOnly){
-      const idx=findPage(Number(raw));
+    const pageQuery=raw.match(/^sayfa\s*:?\s*(\d+)\.?$|^(\d+)\.?(?:\s+sayfa)?$/);
+    if(pageQuery){
+      const idx=findPage(Number(pageQuery[1]??pageQuery[2]));
       if(idx>=0)add("Sayfa "+pages[idx].page,pages[idx].sections.map(s=>s.title).join(" · "),()=>jump(idx),idx===current);
+      else list.append(mk("p","Sayfa numarası 1 ile 604 arasında olmalı."));
     }else{
       const q=pair?pair[1].trim():raw;
       const number=pair?Number(pair[2]):null;

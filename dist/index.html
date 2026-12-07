@@ -5,7 +5,7 @@
   <meta name="theme-color" content="#14382f">
   <meta name="description" content="Kur’an’ı Arapça, Türkçe meal ve ayrı tefsir okuma alanıyla inceleyin.">
   <title>Kur’an Okuma Alanı</title>
-  <link rel="stylesheet" href="style.css"><script defer src="tefsir-data.js"></script><script defer src="baslangic.js"></script>
+  <link rel="stylesheet" href="style.css"><script defer src="tefsir-data.js"></script><script defer src="baslangic.js?v=sayfa1"></script>
 </head>
 <body>
 <header class="top library-top"><a class="brand" href="./">Kur’an Okuma Alanı</a></header>
@@ -18,14 +18,14 @@
     <div class="welcome-actions"><a class="primary-act" id="continue" href="oku.html">Okumaya başla</a><a class="quiet-act" id="home-mark" href="oku.html" hidden>İşaretli sayfa</a></div>
   </section>
   <section class="frame home-index" aria-labelledby="find-title">
-    <h2 id="find-title">Sure ve ayet bul</h2>
-    <p>Sure adı ya da numarasıyla ara. Belirli bir ayet için “Bakara 255” yaz.</p>
+    <h2 id="find-title">Sure, ayet veya sayfa bul</h2>
+    <p>Bir sayfaya gitmek için “42”, bir ayet için “Bakara 255” yaz. Sureyi numarayla bulmak için “sure 36” yazabilirsin.</p>
     <form id="home-form" class="library-search">
-      <label for="home-search" class="sr">Sure veya ayet ara</label>
-      <input id="home-search" type="search" placeholder="Örnek: Bakara 255, Yasin veya 36" autocomplete="off">
+      <label for="home-search" class="sr">Sure, ayet veya Mushaf sayfası ara</label>
+      <input id="home-search" type="search" placeholder="Örnek: 42, Bakara 255 veya Yâsîn" autocomplete="off" enterkeyhint="go">
     </form>
     <p id="home-status" role="status"></p>
-    <ol id="home-results" class="surah-results" aria-label="Sureler"></ol>
+    <ol id="home-results" class="surah-results" aria-label="Arama sonuçları"></ol>
   </section>
   <p class="library-footer">Türkçe metin, uzman incelemesinden geçmemiş bir çeviri taslağıdır. Arapça metin kaynağı: <a href="https://tanzil.net/" target="_blank" rel="noopener">Tanzil Project</a>.</p>
 </main>
