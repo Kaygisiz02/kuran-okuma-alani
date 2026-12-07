@@ -49,6 +49,7 @@ for(const [i,page] of pages.entries())for(const sect of page.sections){
 }
 const normalize=s=>s.trim().toLocaleLowerCase("tr").replace(/ı/g,"i").normalize("NFD").replace(/\p{M}/gu,"").replace(/[’'‘]/g,"");
 function jump(i,chapter,n){
+  clearAudio();
   prior=null;
   panels.close();
   render(i,true);
@@ -102,6 +103,102 @@ el("about").onclick=()=>openPanel("Bu okuma alanı hakkında",()=>{
   body.append(mk("h3","Nasıl kullanılır?"),mk("p","Önceki/sonraki düğmeleriyle sayfa çevir. Sayfalar menüsünde sure aralığını gör veya “Bakara 255” yazarak ilgili ayeti aç. Sayfa rehberindeki bir konu başlığına dokunarak ilgili ayete gidebilirsin. Arapça kaynak bağlantıları okuma ve not ekranlarında ayrıdır."));
   body.append(sourceLink("Arapça metni aç","https://quran.com/ar/page/1"));
 });
+// The audio edition numbers verses continuously across suras (1–6236).
+const audioBase="https://cdn.islamic.network/quran/audio/128/ar.alafasy/";
+const audioRows=pages.flatMap((page,i)=>page.sections.flatMap(s=>s.verses.map(v=>({i,c:s.chapter,n:v.n,title:s.title,id:"ayet-"+s.chapter+"-"+v.n}))));
+const audioById=new Map(audioRows.map((row,i)=>[row.id,i]));
+const voice=el("tilavet-audio"),player=el("tilavet-panel"),launcher=el("tilavet-open"),playButton=el("tilavet-play"),repeatButton=el("tilavet-repeat"),audioStatus=el("tilavet-status");
+let selectedAudio=-1,audioAttempt=0,audioPending=false;
+const audioMessage=message=>{audioStatus.textContent=message};
+const audioLabel=i=>audioRows[i].title+" · "+audioRows[i].n+". ayet";
+function updateAudioButton(){
+  playButton.textContent=audioPending?"İptal et":voice.paused?"Oynat":"Duraklat";
+}
+function paintAudio(center=false){
+  const leaf=el("leaf");
+  for(const node of leaf.querySelectorAll(".verse.listening")){node.classList.remove("listening");node.removeAttribute("aria-current")}
+  const item=audioRows[selectedAudio],node=item?.i===current?el(item.id):null;
+  if(node){
+    node.classList.add("listening");node.setAttribute("aria-current","true");
+    if(center&&!panels.open)node.scrollIntoView({block:"center"});
+  }
+}
+function clearAudio(message){
+  ++audioAttempt;audioPending=false;selectedAudio=-1;voice.pause();
+  if(voice.hasAttribute("src")){voice.removeAttribute("src");voice.load()}
+  paintAudio();
+  if(!player.hidden)audioMessage(message||"Bu sayfadan dinlemek için Oynat’a dokun.");
+  updateAudioButton();
+}
+function showAudio(){
+  player.hidden=false;launcher.setAttribute("aria-expanded","true");
+  document.documentElement.classList.add("tilavet-mode");
+}
+function pauseAudio(){
+  ++audioAttempt;audioPending=false;voice.pause();updateAudioButton();
+  if(selectedAudio>=0)audioMessage(audioLabel(selectedAudio)+" · Duraklatıldı");
+}
+function fallbackAudio(message){
+  if(selectedAudio<0)return;
+  audioPending=false;updateAudioButton();audioMessage(audioLabel(selectedAudio)+" · "+message);
+}
+function startAudio(i,{resume=false}={}){
+  if(!full||audioRows.length!==6236||audioById.size!==6236||!audioRows[i])return;
+  showAudio();
+  const attempt=++audioAttempt;
+  const changed=selectedAudio!==i;
+  selectedAudio=i;
+  const item=audioRows[i], src=audioBase+(i+1)+".mp3";
+  if(item.i!==current){render(item.i);if(!panels.open)scrollTo(0,0)}
+  paintAudio(!resume||changed);
+  audioPending=true; audioMessage(audioLabel(i)+" · Yükleniyor");updateAudioButton();
+  if(voice.getAttribute("src")!==src||voice.error)voice.src=src;
+  else if(!resume||voice.ended){try{voice.currentTime=0}catch{}}
+  voice.play().catch(error=>{
+    if(attempt!==audioAttempt)return;
+    fallbackAudio(error.name==="NotAllowedError"?"Devam etmek için Oynat’a dokun.":"Ses açılamadı. Bağlantını kontrol edip tekrar dene.");
+  });
+}
+voice.addEventListener("playing",()=>{
+  if(selectedAudio<0||voice.paused)return;
+  audioPending=false;updateAudioButton();audioMessage(audioLabel(selectedAudio)+" · Okunuyor");
+});
+voice.addEventListener("pause",()=>{
+  if(selectedAudio<0||audioPending||!voice.paused||voice.ended||voice.error)return;
+  updateAudioButton();audioMessage(audioLabel(selectedAudio)+" · Duraklatıldı");
+});
+voice.addEventListener("ended",()=>{
+  const i=selectedAudio;
+  if(i<0||!voice.ended)return;
+  if(voice.loop){startAudio(i);return}
+  if(audioRows[i+1]?.c===audioRows[i].c){startAudio(i+1);return}
+  clearAudio(audioRows[i].title+" · Sure tamamlandı.");
+});
+voice.addEventListener("error",()=>{
+  if(voice.error)fallbackAudio("Ses açılamadı. Bağlantını kontrol edip tekrar dene.");
+});
+function firstAudioOnPage(){
+ const target=document.querySelector(".verse.target");
+ return audioById.get(target?.id)??audioById.get(el("leaf").querySelector(".verse")?.id);
+}
+launcher.onclick=()=>{
+  if(!player.hidden){playButton.focus();return}
+  startAudio(firstAudioOnPage());
+};
+playButton.onclick=()=>{
+ if(audioPending||!voice.paused){pauseAudio();return}
+ startAudio(selectedAudio>=0?selectedAudio:firstAudioOnPage(),{resume:selectedAudio>=0});
+};
+repeatButton.onclick=()=>{
+ voice.loop=!voice.loop;
+ repeatButton.setAttribute("aria-pressed",String(voice.loop));
+ repeatButton.textContent=voice.loop?"Tekrar açık":"Tekrarla";
+};
+el("tilavet-close").onclick=()=>{
+ clearAudio();player.hidden=true;launcher.setAttribute("aria-expanded","false");
+ document.documentElement.classList.remove("tilavet-mode");launcher.focus();
+};
+window.addEventListener("pagehide",()=>{if(selectedAudio>=0)pauseAudio()});
 function render(index,focus=false){if(index<0||index>=pages.length)return;current=index;const p=pages[index],leaf=el("leaf");leaf.replaceChildren();
 for(const s of p.sections){let h=mk("div","","heading");h.append(mk(leaf.children.length?"h2":"h1",s.title));if(data.descriptions?.[s.chapter]&&(p.page===1||s.verses[0].n===1))h.append(mk("p",data.descriptions[s.chapter]));leaf.append(h);
 if(s.chapter!==1&&s.chapter!==9&&s.verses[0].n===1){
@@ -111,8 +208,8 @@ if(s.chapter!==1&&s.chapter!==9&&s.verses[0].n===1){
 }
 for(const v of s.verses){const row=mk("div","","verse"),num=mk("span",v.n+".","num");row.id="ayet-"+s.chapter+"-"+v.n;row.tabIndex=-1;num.setAttribute("aria-label",v.n+". ayet");const cell=mk("div","","verse-text");
 if(arabic){const ar=mk("p",arabic.get(s.chapter+":"+v.n),"ar");ar.lang="ar";ar.dir="rtl";cell.append(ar)}
-cell.append(mk("div",v.tr,"text tr"));row.append(num,cell);if(v.note||guide.notes[s.chapter+":"+v.n]){const b=mk("button","Açıklama","note");b.setAttribute("aria-label",s.title+" "+v.n+". ayet açıklaması");b.onclick=()=>openNote(s,v);row.append(b)}leaf.append(row)}}
-el("folio").textContent="Sayfa "+p.page+" / 604";el("coverage").textContent=coverage();el("previous").disabled=index===0;el("next").disabled=index===pages.length-1;syncBookmarks();save("page",p.page);
+cell.append(mk("div",v.tr,"text tr"));row.append(num,cell);const listen=mk("button","Dinle","verse-listen");listen.type="button";listen.setAttribute("aria-label",s.title+" "+v.n+". ayeti dinle");listen.onclick=()=>startAudio(audioById.get(row.id));row.append(listen);if(v.note||guide.notes[s.chapter+":"+v.n]){const b=mk("button","Açıklama","note");b.setAttribute("aria-label",s.title+" "+v.n+". ayet açıklaması");b.onclick=()=>openNote(s,v);row.append(b)}leaf.append(row)}}
+el("folio").textContent="Sayfa "+p.page+" / 604";el("coverage").textContent=coverage();el("previous").disabled=index===0;el("next").disabled=index===pages.length-1;syncBookmarks();paintAudio();save("page",p.page);
 if(location.hash!=="#sayfa-"+p.page)history.replaceState(null,"","#sayfa-"+p.page);el("status").textContent="Sayfa "+p.page+": "+p.sections.map(s=>s.title).join(", ");if(focus){scrollTo(0,0);leaf.focus({preventScroll:true})}}
 function markedPages(){
   const legacy=Number(read("mark"));
@@ -154,7 +251,7 @@ el("bookmarks").onclick=()=>openPanel("Yer imleri",()=>{
   };
   draw();
 });
-function turn(delta){render(current+delta,true)}
+function turn(delta){const next=current+delta;if(next<0||next>=pages.length)return;clearAudio();render(next,true)}
 el("previous").onclick=()=>turn(-1);el("next").onclick=()=>turn(1);el("bookmark").onclick=()=>{const p=pages[current].page,items=markedPages(),same=items.includes(p);writeMarks(same?items.filter(n=>n!==p):[p,...items]);syncBookmarks();el("status").textContent=same?"İşaret kaldırıldı":"Sayfa işaretlendi"};
 el("directory").onclick=()=>openPanel("Sureler ve sayfa aralıkları",()=>{
   const label=mk("label","Sure adı, ayet veya sayfa numarası");
@@ -206,6 +303,7 @@ el("leaf").addEventListener("touchstart",e=>{const p=e.changedTouches[0];pointer
 function showHash(){
  const pair=location.hash.match(/^#ayet-(\d+)-(\d+)$/);
  if(pair){const c=Number(pair[1]),v=Number(pair[2]);const i=directory.get(c)?.ayahs.get(v);if(i!==undefined){jump(i,c,v);return}}
+ clearAudio();
  const n=location.hash.match(/^#sayfa-(\d+)$/)?.[1];const i=findPage(n||read("page"));render(i<0?0:i);
 }
 apply();
