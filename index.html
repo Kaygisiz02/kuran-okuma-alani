@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14382f">
+  <title>Kur’an Okuma Alanı</title>
+  <script>
+    const reader = new URL("./dist/", location.href);
+    reader.search = location.search;
+    reader.hash = location.hash;
+    location.replace(reader);
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Kur’an Okuma Alanı</h1>
+    <a href="./dist/">Okuma alanını aç</a>
+  </main>
+</body>
+</html>
