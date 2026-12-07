@@ -15,3 +15,9 @@ Tarayıcıda http://localhost:8000 adresini aç. Ana sayfadan sure ve ayet araya
 - Arapça metin: [Tanzil Project](https://tanzil.net/). Dağıtım koşulları ve telif bildirimi Arapça dosyada yer alır.
 - Türkçe çeviri: Arapça metinden hazırlanmış yapay zekâ destekli taslak; Diyanet meali değildir ve uzman onayından geçmiş sayılmaz.
 - Tefsir: Elmalılı Muhammed Hamdi Yazır’ın *Hak Dini Kur’an Dili* eserinin [Mushafoku'daki dijital nüshası](https://www.mushafoku.com/tefsir/). Nüsha ve kaynak bilgisi uygulamada gösterilir.
+
+## Arama
+
+- Mushaf sayfası: `42`, `sayfa 42` veya `42. sayfa`. Sayfa aralığı 1–604.
+- Ayet: `Bakara 255` veya `2:255`.
+- Sure: `Yâsîn` veya `sure 36`.
