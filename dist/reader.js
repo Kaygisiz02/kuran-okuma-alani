@@ -112,10 +112,50 @@ if(s.chapter!==1&&s.chapter!==9&&s.verses[0].n===1){
 for(const v of s.verses){const row=mk("div","","verse"),num=mk("span",v.n+".","num");row.id="ayet-"+s.chapter+"-"+v.n;row.tabIndex=-1;num.setAttribute("aria-label",v.n+". ayet");const cell=mk("div","","verse-text");
 if(arabic){const ar=mk("p",arabic.get(s.chapter+":"+v.n),"ar");ar.lang="ar";ar.dir="rtl";cell.append(ar)}
 cell.append(mk("div",v.tr,"text tr"));row.append(num,cell);if(v.note||guide.notes[s.chapter+":"+v.n]){const b=mk("button","Açıklama","note");b.setAttribute("aria-label",s.title+" "+v.n+". ayet açıklaması");b.onclick=()=>openNote(s,v);row.append(b)}leaf.append(row)}}
-el("folio").textContent="Sayfa "+p.page+" / 604";el("coverage").textContent=coverage();el("previous").disabled=index===0;el("next").disabled=index===pages.length-1;const marked=Number(read("mark"))===p.page;el("bookmark").setAttribute("aria-pressed",marked);el("bookmark").textContent=marked?"İşaretli":"İşaretle";save("page",p.page);
+el("folio").textContent="Sayfa "+p.page+" / 604";el("coverage").textContent=coverage();el("previous").disabled=index===0;el("next").disabled=index===pages.length-1;syncBookmarks();save("page",p.page);
 if(location.hash!=="#sayfa-"+p.page)history.replaceState(null,"","#sayfa-"+p.page);el("status").textContent="Sayfa "+p.page+": "+p.sections.map(s=>s.title).join(", ");if(focus){scrollTo(0,0);leaf.focus({preventScroll:true})}}
+function markedPages(){
+  const legacy=Number(read("mark"));
+  let items=[];
+  try{const parsed=JSON.parse(read("marks"));if(Array.isArray(parsed))items=parsed}catch{}
+  return [...new Set([legacy,...items].filter(n=>Number.isInteger(n)&&findPage(n)>=0))];
+}
+function writeMarks(items){
+  save("marks",JSON.stringify(items));
+  save("mark",items[0]??"");
+}
+function syncBookmarks(){
+  const items=markedPages(),marked=items.includes(pages[current].page);
+  el("bookmark").setAttribute("aria-pressed",marked);
+  el("bookmark").textContent=marked?"İşaretli":"İşaretle";
+}
+el("bookmarks").onclick=()=>openPanel("Yer imleri",()=>{
+  const list=mk("div");
+  body.append(mk("p","İşaretlediğin sayfalar yalnızca bu cihazda tutulur.","guide-caption"),list);
+  const draw=()=>{
+    list.replaceChildren();
+    const items=markedPages();
+    if(!items.length)list.append(mk("p","Henüz yer imi yok. Okurken alttaki İşaretle düğmesiyle sayfa ekle."));
+    for(const n of items){
+      const i=findPage(n),item=mk("div","","bookmark-item");
+      const b=mk("button","","pagepick");b.type="button";
+      b.append(mk("span","Sayfa "+n),mk("span",pages[i].sections.map(s=>s.title).join(" · "),"picksub"));
+      if(i===current)b.setAttribute("aria-current","page");
+      b.onclick=()=>jump(i);
+      const remove=mk("button","Kaldır");remove.type="button";
+      remove.setAttribute("aria-label","Sayfa "+n+" yer imini kaldır");
+      remove.onclick=()=>{
+        writeMarks(markedPages().filter(p=>p!==n));syncBookmarks();draw();
+        (list.querySelector(".pagepick")||el("close")).focus();
+        el("status").textContent="Sayfa "+n+" yer imlerinden kaldırıldı";
+      };
+      item.append(b,remove);list.append(item);
+    }
+  };
+  draw();
+});
 function turn(delta){render(current+delta,true)}
-el("previous").onclick=()=>turn(-1);el("next").onclick=()=>turn(1);el("bookmark").onclick=()=>{const p=pages[current].page;const same=Number(read("mark"))===p;save("mark",same?"":p);render(current);el("status").textContent=same?"İşaret kaldırıldı":"Sayfa işaretlendi"};
+el("previous").onclick=()=>turn(-1);el("next").onclick=()=>turn(1);el("bookmark").onclick=()=>{const p=pages[current].page,items=markedPages(),same=items.includes(p);writeMarks(same?items.filter(n=>n!==p):[p,...items]);syncBookmarks();el("status").textContent=same?"İşaret kaldırıldı":"Sayfa işaretlendi"};
 el("directory").onclick=()=>openPanel("Sureler ve sayfa aralıkları",()=>{
   const label=mk("label","Sure adı, ayet veya sayfa numarası");
   label.htmlFor="filter";
